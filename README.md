@@ -16,15 +16,17 @@
   <img src="docker.png" width="68" height="68" alt="Docker" title="Docker">
   <img src="maven.png" width="68" height="68" alt="Maven" title="Maven">
   <img src="gradle.png" width="68" height="68" alt="Gradle" title="Gradle">
+  <img src="claude.png" width="68" height="68" alt="Claude" title="Claude">
+  <img src="codex.png" width="68" height="68" alt="Codex" title="Codex">
 </p>
 
 ## My recent projects
 
-**Spoove** is a dating app that connects people through shared sports and local activities.
+**[Spoove](https://spoove.io/)** is a dating app that connects people through shared sports and local activities.
 
-**Amedare** is a digital journal for tracking habits, sleep and mood in one monthly view.
+**[Amedare](https://amedare.app/)** is a digital journal for tracking habits, sleep and mood in one monthly view.
 
-**Dogklejki** is an online shop where dog lovers can find illustrated sticker sets by breed.
+**[Dogklejki](https://dogklejki.pl/)** is an online shop where dog lovers can find illustrated sticker sets by breed.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/wrobeldawid/"><img src="linkedin.png" width="48" alt="LinkedIn" title="LinkedIn"></a>
